@@ -1,5 +1,7 @@
 # A pure javascript shim for WASI
 
+**This packge is a placeholder used to work through some dependencies problems for a consumer. please see [bjorne3/browser_wasi_shim](https://github.com/bjorn3/browser_wasi_shim) for the root package.**
+
 Implementation status: A subset of wasi_snapshot_preview1 is implemented. The rest either throws an exception, returns an error or is incorrectly implemented.
 
 ## Usage
